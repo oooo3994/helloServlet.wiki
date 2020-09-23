@@ -1,5 +1,5 @@
 Welcome to the helloServlet wiki!
 
-![](c://Temp//1.png)
-![](c://Temp//2.png)
-![](c://Temp//3.png)
+![](file:///C:/Temp/1.PNG)
+![](file:///C:/Temp/2.PNG)
+![](file:///C:/Temp/3.PNG)
