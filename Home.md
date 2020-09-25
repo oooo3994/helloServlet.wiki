@@ -4,7 +4,7 @@
 
 **(1) CustomerService.java**
 
-**(2) DoRegister.java **
+**(2) DoRegister.java**
 
 **(3) registerForm.jsp**
 
