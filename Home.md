@@ -6,6 +6,9 @@
 
 
 **(1) CustomerService.java**
+id, password, name, gender, email을 인자로 받아 Customer를 리턴하는 register함수 작성.
+
+인자로 받은 값들을 프로퍼티로 갖는 customer 객체를 생성 -> addCustomer함수를 이용해 객체를 등록 -> 객체를 리턴
 
 **(2) DoRegister.java**
 
