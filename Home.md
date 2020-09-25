@@ -1,6 +1,6 @@
 첨부된 소스코드에서 수정한 것 -> (1) CustomerService.java
 
-***
+*
 
 
 추가로 작성한 코드 -> (2) DoRegister.java, (3) registerForm.jsp, (4) registerSuccess.jsp
